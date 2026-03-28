@@ -1,0 +1,7 @@
+{
+  "name": "@repo/shared",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
