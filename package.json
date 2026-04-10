@@ -10,6 +10,9 @@
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "@babel/preset-react": "^7.28.5",
     "prettier": "^3.7.4",
     "turbo": "^2.8.21",
     "typescript": "5.9.2"
